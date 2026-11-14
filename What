@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ครูภาษาอังกฤษอวบ ๆ แห่งโรงเรียนกะทู้วิทยา</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  background: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  font-family: 'Sarabun', 'Noto Sans Thai', sans-serif;
+}
+#video {
+  width: 100vw;
+  max-width: 430px;
+  height: 100vh;
+  max-height: 932px;
+  background: #87CEEB;
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+}
+.scene {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+.scene.active { opacity: 1; }
+.subtitle {
+  position: absolute;
+  bottom: 80px;
+  left: 20px;
+  right: 20px;
+  background: rgba(0,0,0,0.75);
+  color: white;
+  padding: 16px 20px;
+  border-radius: 16px;
+  font-size: 22px;
+  line-height: 1.4;
+  font-weight: 600;
+  text-shadow: 0 1px 2px black;
+}
+.teacher {
+  width: 140px;
+  height: 180px;
+  background: #5DADE2;
+  border-radius: 70px 70px 40px 40px;
+  position: relative;
+  margin-bottom: 20px;
+}
+.teacher::before {
+  content: '';
+  position: absolute;
+  top: 20px; left: 30px;
+  width: 80px; height: 80px;
+  background: #F5CBA7;
+  border-radius: 50%;
+}
+.teacher::after {
+  content: '';
+  position: absolute;
+  bottom: -30px; left: 40px;
+  width: 60px; height: 50px;
+  background: #2C3E50;
+  border-radius: 10px;
+}
+.paper {
+  width: 80px;
+  height: 100px;
+  background: #F9E79F;
+  border: 2px solid #F4D03F;
+  margin: 5px;
+  display: inline-block;
+  position: relative;
+}
+.paper.thick {
+  box-shadow: 4px 4px 0 #E67E22, 8px 8px 0 #D35400;
+}
+.school {
+  width: 200px;
+  height: 120px;
+  background: #1ABC9C;
+  border-radius: 10px 10px 0 0;
+  position: relative;
+}
+.school::before {
+  content: 'กะทู้วิทยา';
+  position: absolute;
+  top: 20px; left: 0; right: 0;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+}
+h1 { color: #2C3E50; font-size: 28px; margin: 10px 0; }
+p { color: #34495E; font-size: 18px; }
+</style>
+</head>
+<body>
+<div id="video">
+  <!-- Scene 1 -->
+  <div class="scene" id="s1">
+    <div class="school"></div>
+    <h1>โรงเรียนกะทู้วิทยา</h1>
+    <div class="subtitle">รู้ไหมว่าที่โรงเรียนกะทู้วิทยา<br>มีครูภาษาอังกฤษคนหนึ่ง<br>ที่นักเรียนทั้งรักทั้งกลัว</div>
+  </div>
+
+  <!-- Scene 2 -->
+  <div class="scene" id="s2">
+    <div class="teacher"></div>
+    <p>ครูตัวอวบ ๆ สอนสนุก</p>
+    <div class="paper"></div><div class="paper"></div><div class="paper"></div>
+    <div class="subtitle">ครูคนนี้ตัวอวบ ๆ สอนสนุก<br>เสียงดังฟังชัด<br>แต่พอถึงเวลาให้งานแล้ว... งานมันเยอะจนกระดาษเต็มโต๊ะ</div>
+  </div>
+
+  <!-- Scene 3 -->
+  <div class="scene" id="s3">
+    <div class="paper thick" style="width:120px;height:160px;font-size:24px;display:flex;align-items:center;justify-content:center;font-weight:bold;">1/100</div>
+    <h1 style="color:#E74C3C;">หนึ่งร้อยหน้า!</h1>
+    <div class="subtitle">ข้อสอบคัดเลือกครั้งหนึ่ง<br>นักเรียนเปิดมาเจอ...<br>หนึ่งร้อยหน้า</div>
+  </div>
+
+  <!-- Scene 4 -->
+  <div class="scene" id="s4">
+    <div style="font-size:60px;">😮😮😮</div>
+    <h1>ครูครับ นี่ข้อสอบ<br>หรือสมุดจด?!</h1>
+    <div class="subtitle">ทุกคนนั่งมองกันแล้วพูดพร้อมกันว่า<br>ครูครับ นี่ข้อสอบหรือสมุดจด</div>
+  </div>
+
+  <!-- Scene 5 -->
+  <div class="scene" id="s5">
+    <div class="teacher"></div>
+    <p>สอนละเอียดจริง ๆ</p>
+    <div style="font-size:40px;">📝✏️</div>
+    <div class="subtitle">แต่พอทำไปทำมา กลับได้คะแนนดีกว่าที่คิด<br>เพราะครูสอนละเอียดจริง ๆ</div>
+  </div>
+
+  <!-- Scene 6 -->
+  <div class="scene" id="s6">
+    <div style="font-size:50px;">🎓</div>
+    <h1>นักเรียนที่จบไปแล้ว<br>ยังจำครูคนนี้ได้</h1>
+    <div class="subtitle">ถึงวันนี้ นักเรียนที่จบไปแล้วหลายคน<br>ยังจำครูคนนี้ได้<br>และขอบคุณที่ทำให้อ่านภาษาอังกฤษได้คล่อง</div>
+  </div>
+
+  <!-- Scene 7 -->
+  <div class="scene" id="s7">
+    <div class="teacher"></div>
+    <h1>งานเยอะไม่ได้แย่เสมอไป<br>ถ้าครูตั้งใจสอนจริง ๆ</h1>
+    <div class="subtitle">บางทีงานเยอะก็ไม่ใช่เรื่องแย่เสมอไป<br>ถ้าครูตั้งใจสอนจริง ๆ</div>
+  </div>
+</div>
+
+<script>
+const scenes = document.querySelectorAll('.scene');
+const timings = [0, 8000, 18000, 32000, 45000, 58000, 72000, 82000];
+let current = 0;
+
+function showScene(index) {
+  scenes.forEach(s => s.classList.remove('active'));
+  if (scenes[index]) scenes[index].classList.add('active');
+}
+
+function play() {
+  showScene(0);
+  timings.forEach((time, i) => {
+    setTimeout(() => {
+      if (i < scenes.length) showScene(i);
+    }, time);
+  });
+  // Loop
+  setTimeout(play, 90000);
+}
+
+play();
+</script>
+</body>
+</html>
